@@ -32,7 +32,7 @@ import java.util.concurrent.Executors;
                 ChuyenDi.class,
                 DanhGia.class
         },
-        version = 2,
+        version = 4,
         exportSchema = false
 )
 public abstract class AppDatabase extends RoomDatabase {
@@ -94,38 +94,54 @@ public abstract class AppDatabase extends RoomDatabase {
                     long idAmThuc = dmDao.insert(new DanhMuc("Ẩm thực"));
 
                     List<DiaDiem> samplePlaces = new ArrayList<>();
+
+// 1. Tràng An
                     samplePlaces.add(new DiaDiem((int) idDiTich, "Quần thể danh thắng Tràng An",
                             "Xã Trường Yên, Huyện Hoa Lư, Tỉnh Ninh Bình", 20.2506, 105.9745,
                             "Di sản Văn hóa và Thiên nhiên Thế giới được UNESCO công nhận kép với hệ thống hang động đá vôi kỳ vĩ.",
                             "img_trang_an", 250000));
+
+// 2. Mù Cang Chải
                     samplePlaces.add(new DiaDiem((int) idThienNhien, "Ruộng bậc thang Mù Cang Chải",
                             "Huyện Mù Cang Chải, Tỉnh Yên Bái", 21.8492, 104.0864,
                             "Kỳ quan ruộng bậc thang vàng óng trên những sườn đồi Tây Bắc hùng vĩ.",
                             "img_ruong_bac_thang", 0));
+
+// 3. Hội An (Đã đổi từ img_photo1 -> img_hoi_an)
                     samplePlaces.add(new DiaDiem((int) idDiTich, "Phố cổ Hội An",
                             "Phường Minh An, Thành phố Hội An, Tỉnh Quảng Nam", 15.8801, 108.3380,
                             "Đô thị cổ bên sông Hoài với kiến trúc nhà cổ rêu phong, đèn lồng rực rỡ về đêm.",
-                            "img_photo1", 80000));
-                    samplePlaces.add(new DiaDiem((int) idThienNhien, "Hồ Xuân Hương & Đồi Đa Phú",
+                            "img_hoi_an", 80000));
+
+// 4. Đà Lạt (Đã đổi từ img_photo2 -> img_da_lat)
+                    samplePlaces.add(new DiaDiem((int) idThienNhien, "Đồi Đa Phú",
                             "Thành phố Đà Lạt, Tỉnh Lâm Đồng", 11.9404, 108.4583,
-                            "Không khí se lạnh đặc trưng của cao nguyên Lâm Viên, lý tưởng để săn mây và ngắm hoa dã quỳ.",
-                            "img_photo2", 0));
+                            "Là địa điểm du lịch nổi tiếng tại Đà Lạt, được yêu thích bởi khung cảnh đồi thông xanh mát, không khí trong lành và cảnh bình minh tuyệt đẹp. Đây là nơi lý tưởng để săn mây, ngắm cảnh và chụp ảnh thiên nhiên.",
+                            "img_da_lat", 0));
+
+// 5. Phú Quốc (Đã đổi từ img_photo1 -> img_phu_quoc)
                     samplePlaces.add(new DiaDiem((int) idBienDao, "Bãi Sao Phú Quốc",
                             "Phường An Thới, Thành phố Phú Quốc, Tỉnh Kiên Giang", 10.0564, 104.0353,
                             "Bãi cát trắng mịn như kem cùng làn nước biển xanh ngọc bích trong vắt.",
-                            "img_photo1", 0));
+                            "img_phu_quoc", 0));
+
+// 6. Vịnh Hạ Long (Đã đổi từ img_trang_an -> img_ha_long)
                     samplePlaces.add(new DiaDiem((int) idBienDao, "Vịnh Hạ Long",
                             "Thành phố Hạ Long, Tỉnh Quảng Ninh", 20.9101, 107.1839,
                             "Kỳ quan thiên nhiên thế giới với hàng nghìn đảo đá vôi lớn nhỏ trên mặt vịnh xanh.",
-                            "img_trang_an", 290000));
+                            "img_ha_long", 290000));
+
+// 7. Chợ Bến Thành (Đã đổi từ img_photo2 -> img_cho_ben_thanh)
                     samplePlaces.add(new DiaDiem((int) idAmThuc, "Chợ Bến Thành",
                             "Quận 1, Thành phố Hồ Chí Minh", 10.7725, 106.6980,
                             "Biểu tượng văn hóa và thiên đường ẩm thực đường phố đặc sắc của Sài Gòn.",
-                            "img_photo2", 0));
+                            "img_cho_ben_thanh", 0));
+
+// 8. Fansipan (Đã đổi từ img_ruong_bac_thang -> img_fansipan)
                     samplePlaces.add(new DiaDiem((int) idThienNhien, "Đỉnh Fansipan",
                             "Thị xã Sa Pa, Tỉnh Lào Cai", 22.3033, 103.7750,
                             "Nóc nhà Đông Dương ở độ cao 3.143m giữa biển mây Hoàng Liên Sơn.",
-                            "img_ruong_bac_thang", 800000));
+                            "img_fansipan", 800000));
 
                     ddDao.insertAll(samplePlaces);
                 }
