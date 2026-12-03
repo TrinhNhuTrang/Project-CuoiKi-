@@ -255,7 +255,7 @@
                         <View
                             android:layout_width="match_parent"
                             android:layout_height="224dp"
-                            android:background="@color/home_empty_image" />
+                            android:background="@drawable/bg_dalat" />
                     </FrameLayout>
 
                     <FrameLayout
@@ -285,12 +285,6 @@
                     </FrameLayout>
                 </LinearLayout>
 
-                <androidx.recyclerview.widget.RecyclerView
-                    android:id="@+id/searchPlaces"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:nestedScrollingEnabled="false"
-                    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
             </FrameLayout>
 
         </LinearLayout>

@@ -82,11 +82,6 @@
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
 
-        <activity
-            android:name=".ForgotPasswordActivity"
-            android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
-
         <!-- CÁC MÀN HÌNH TÌM KIẾM VÀ ĐỊA ĐIỂM YÊU THÍCH -->
         <activity
             android:name=".TimKiemActivity"

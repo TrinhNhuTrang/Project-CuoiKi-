@@ -77,6 +77,7 @@ public class LichTrinhActivity extends AppCompatActivity {
             });
         }
 
+
         setupRecyclerView();
         setupCalendar(savedInstanceState);
         observeTrips();
