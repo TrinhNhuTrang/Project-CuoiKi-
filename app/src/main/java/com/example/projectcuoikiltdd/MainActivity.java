@@ -5,31 +5,33 @@ import android.os.Bundle;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowCompat;
+import androidx.core.view.WindowInsetsCompat;
 
-import com.google.android.material.bottomnavigation.BottomNavigationView;
+import com.example.projectcuoikiltdd.databinding.ActivityMainBinding;
 
 public class MainActivity extends AppCompatActivity {
-
-    private final Account account = new Account();
-
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        EdgeToEdge.enable(this);
 
-        // Kiểm tra trạng thái đăng nhập
-        if (!account.isLoggedIn()) {
-            Intent intent = new Intent(this, LoginActivity.class);
-            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK |
-                    Intent.FLAG_ACTIVITY_CLEAR_TASK);
-            startActivity(intent);
-            finish();
-            return;
-        }
+        ActivityMainBinding binding = ActivityMainBinding.inflate(getLayoutInflater());
+        setContentView(binding.getRoot());
+        WindowCompat.getInsetsController(getWindow(), binding.getRoot())
+                .setAppearanceLightStatusBars(true);
 
-        EdgeToEdge.enable(this);setContentView(R.layout.activity_main);
+        ViewCompat.setOnApplyWindowInsetsListener(binding.main, (v, insets) -> {
+            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, 0);
+            return insets;
+        });
 
-        BottomNavigationView bottomNav = findViewById(R.id.bottom_navigation);
-
-        BottomNavigation.setup(this, bottomNav, R.id.nav_home);
+        binding.homeProfileButton.setOnClickListener(v ->
+                startActivity(new Intent(this, ProfileActivity.class)));
+        BottomNavigation.setup(this, binding.bottomNavigation, R.id.nav_home);
+        binding.bottomNavigation.setItemActiveIndicatorEnabled(false);
     }
 }

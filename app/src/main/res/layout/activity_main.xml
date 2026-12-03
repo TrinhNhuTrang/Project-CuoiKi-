@@ -187,7 +187,7 @@
                         android:layout_height="match_parent"
                         android:importantForAccessibility="no"
                         android:scaleType="centerCrop"
-                        android:src="@drawable/img_photo1" />
+                        android:src="@drawable/img_ha_long" />
 
                     <View
                         android:layout_width="match_parent"
