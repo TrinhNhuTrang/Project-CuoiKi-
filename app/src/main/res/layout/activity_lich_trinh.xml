@@ -72,8 +72,13 @@
                         android:src="@drawable/ic_bell" />
 
                     <ImageView
+                        android:id="@+id/img_avatar"
                         android:layout_width="40dp"
                         android:layout_height="40dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:clickable="true"
+                        android:contentDescription="@string/home_profile"
+                        android:focusable="true"
                         android:src="@drawable/ic_account_circle" />
                 </LinearLayout>
             </RelativeLayout>

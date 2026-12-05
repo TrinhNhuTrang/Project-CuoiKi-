@@ -57,8 +57,9 @@
                     android:layout_height="32dp"
                     android:layout_marginStart="4dp"
                     android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="@string/trip_delete_content_description"
                     android:padding="6dp"
-                    android:src="@drawable/ic_rargbe"
+                    android:src="@drawable/ic_delete"
                     app:tint="#D32F2F" />
             </LinearLayout>
         </RelativeLayout>

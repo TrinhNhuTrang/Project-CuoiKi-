@@ -99,7 +99,12 @@ final class MonthCalendar {
         cell.setGravity(Gravity.CENTER);
         cell.setTextSize(13);
         cell.setText(String.format(Locale.getDefault(), "%d", date.get(Calendar.DAY_OF_MONTH)));
-        if(highlighted.test(date)){cell.setText(cell.getText()+" •");cell.setTypeface(Typeface.DEFAULT_BOLD);}
+        if (highlighted.test(date)) {
+            int dot = isToday && !endpoint ? R.drawable.ic_dot_white : R.drawable.ic_dot_green;
+            cell.setCompoundDrawablesWithIntrinsicBounds(0, 0, 0, dot);
+            cell.setCompoundDrawablePadding(2);
+            cell.setTypeface(Typeface.DEFAULT_BOLD);
+        }
         cell.setContentDescription(context.getString(R.string.trip_calendar_full_date,
                 date.get(Calendar.DAY_OF_MONTH), date.get(Calendar.MONTH) + 1,
                 date.get(Calendar.YEAR)));

@@ -58,6 +58,8 @@ public class LichTrinhActivity extends LocalizedActivity {
                 startActivity(new Intent(this, TaoChuyenDiActivity.class)));
         findViewById(R.id.itineraryDiscover).setOnClickListener(v ->
                 startActivity(new Intent(this, TimKiemActivity.class)));
+        findViewById(R.id.img_avatar).setOnClickListener(v ->
+                startActivity(new Intent(this, ProfileActivity.class)));
 
         findViewById(R.id.itineraryChat).setOnClickListener(v -> startActivity(new Intent(this, ChatActivity.class)));
         setupRecyclerView();

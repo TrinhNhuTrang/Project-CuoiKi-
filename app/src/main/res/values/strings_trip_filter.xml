@@ -4,4 +4,5 @@
     <string name="trip_filter_pick_date">Chọn ngày…</string>
     <string name="trip_filter_day_count">Ngày %1$d/%2$d (%3$d)</string>
     <string name="trip_calendar_no_selection">Chưa chọn ngày</string>
+    <string name="trip_delete_content_description">Xóa chuyến đi</string>
 </resources>

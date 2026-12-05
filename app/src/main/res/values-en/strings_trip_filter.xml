@@ -4,4 +4,5 @@
     <string name="trip_filter_pick_date">Choose date…</string>
     <string name="trip_filter_day_count">Date %1$d/%2$d (%3$d)</string>
     <string name="trip_calendar_no_selection">No date selected</string>
+    <string name="trip_delete_content_description">Delete trip</string>
 </resources>
