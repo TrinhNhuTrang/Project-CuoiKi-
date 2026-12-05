@@ -50,6 +50,8 @@
             android:layout_width="24dp"
             android:layout_height="24dp"
             android:padding="2dp"
+            android:id="@+id/reviewShare"
+            android:contentDescription="@string/ui_share_review"
             android:src="@drawable/ic_share" />
 
         <com.google.android.material.imageview.ShapeableImageView
@@ -59,7 +61,7 @@
             android:scaleType="centerCrop"
             android:src="@drawable/ic_account_circle"
             app:shapeAppearanceOverlay="@style/CircleImage"
-            tools:src="@drawable/img_avatar" />
+            tools:src="@drawable/ic_account_circle" />
     </LinearLayout>
 
     <ScrollView
@@ -347,7 +349,7 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:text="🏞 Cảnh quan"
+                            android:text="@string/ui_5340b17f75fe"
                             android:textSize="11sp" />
 
                         <TextView
@@ -372,7 +374,7 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:text="🚣 Dịch vụ thuyền"
+                            android:text="@string/ui_76483e77a4b4"
                             android:textSize="11sp" />
 
                         <TextView
@@ -404,7 +406,7 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:text="🧹 Vệ sinh"
+                            android:text="@string/ui_359a30464a81"
                             android:textSize="11sp" />
 
                         <TextView
@@ -429,7 +431,7 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:text="💰 Giá hợp lý"
+                            android:text="@string/ui_7db555c10c4d"
                             android:textSize="11sp" />
 
                         <TextView
@@ -462,7 +464,7 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="Chia sẻ trải nghiệm của bạn"
+                        android:text="@string/ui_79d0b72c6c23"
                         android:textColor="@color/text_dark"
                         android:textSize="14sp"
                         android:textStyle="bold" />
@@ -473,7 +475,7 @@
                         android:background="@drawable/bg_tag"
                         android:paddingHorizontal="8dp"
                         android:paddingVertical="3dp"
-                        android:text="Tích 50 xu"
+                        android:text="@string/ui_3d85b733ce8b"
                         android:textColor="@color/green_dark"
                         android:textSize="10sp" />
                 </LinearLayout>
@@ -544,7 +546,7 @@
                     android:layout_marginTop="10dp"
                     android:background="@drawable/bg_input"
                     android:gravity="top"
-                    android:hint="Chia sẻ nhận xét chi tiết của bạn về cảnh sắc, trải nghiệm chèo đò, mẹo du lịch..."
+                    android:hint="@string/ui_c5004f70768a"
                     android:padding="10dp"
                     android:textSize="12sp" />
 
@@ -571,16 +573,16 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Thêm ảnh"
+                            android:text="@string/ui_0f74781e9d39"
                             android:textColor="@color/green_primary"
                             android:textSize="9sp" />
                     </LinearLayout>
 
-                    <LinearLayout
+                    <HorizontalScrollView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"><LinearLayout
                         android:id="@+id/reviewSelectedPhotos"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:orientation="horizontal" />
+                        android:orientation="horizontal" /></HorizontalScrollView>
 
                     <LinearLayout
                         android:layout_width="0dp"
@@ -592,7 +594,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Tối đa 5 ảnh"
+                            android:text="@string/ui_fcdbfedb6743"
                             android:textColor="@color/text_gray"
                             android:textSize="10sp" />
 
@@ -613,7 +615,7 @@
                     android:layout_marginTop="12dp"
                     android:background="@drawable/bg_button"
                     android:gravity="center"
-                    android:text="➤ Gửi đánh giá"
+                    android:text="@string/ui_4da4ba483dee"
                     android:textColor="@color/white"
                     android:textStyle="bold" />
             </LinearLayout>
@@ -629,7 +631,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="Đánh giá từ cộng đồng"
+                    android:text="@string/ui_693db9940c75"
                     android:textColor="@color/text_dark"
                     android:textSize="14sp"
                     android:textStyle="bold" />
@@ -660,6 +662,7 @@
                         android:background="@drawable/bg_chip_on"
                         android:paddingHorizontal="14dp"
                         android:paddingVertical="7dp"
+                        android:id="@+id/reviewFilterAll"
                         android:text="@string/review_filter_all"
                         android:textColor="@color/white"
                         android:textSize="12sp"
@@ -672,6 +675,7 @@
                         android:background="@drawable/bg_chip_off"
                         android:paddingHorizontal="14dp"
                         android:paddingVertical="7dp"
+                        android:id="@+id/reviewFilterPhotos"
                         android:text="@string/review_filter_photos"
                         android:textColor="@color/green_dark"
                         android:textSize="12sp"
@@ -684,6 +688,7 @@
                         android:background="@drawable/bg_chip_off"
                         android:paddingHorizontal="14dp"
                         android:paddingVertical="7dp"
+                        android:id="@+id/reviewFilterFive"
                         android:text="@string/review_filter_five"
                         android:textColor="@color/green_dark"
                         android:textSize="12sp"

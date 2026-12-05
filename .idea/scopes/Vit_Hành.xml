@@ -1,0 +1,3 @@
+<component name="DependencyValidationManager">
+  <scope name="Việt Hành" pattern="file:app/src//*||file:src//*||file:app/backend/src//*||file:backend/src//*||file:docs//*||file:README.md||file:app/backend/README.md||file:backend/README.md||file:build.gradle.kts||file:settings.gradle.kts||file:app/build.gradle.kts||file:gradle/libs.versions.toml||file:app/backend/pom.xml||file:backend/pom.xml||file:pom.xml||file:firebase.json||file:firestore.rules||file:app/google-services.json||file:google-services.json||file:start-backend.bat||file:RUN_AI.cmd||file:app/backend/run-backend.ps1||file:backend/run-backend.ps1||file:run-backend.ps1" />
+</component>

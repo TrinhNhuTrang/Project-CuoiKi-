@@ -5,7 +5,10 @@ import androidx.room.Entity;
 import androidx.room.Index;
 import androidx.room.PrimaryKey;
 
-@Entity(tableName = "NguoiDung", indices = {@Index(value = {"email"}, unique = true)})
+@Entity(tableName = "NguoiDung", indices = {
+        @Index(value = {"email"}, unique = true),
+        @Index(value = {"firebaseUid"}, unique = true)
+})
 public class NguoiDung {
     @PrimaryKey(autoGenerate = true)
     private int idNguoiDung;
@@ -21,6 +24,15 @@ public class NguoiDung {
 
     @ColumnInfo(name = "soDienThoai")
     private String soDienThoai;
+    private String avatarUri;
+    private String recoveryHash;
+    private String firebaseUid;
+    public String getFirebaseUid() { return firebaseUid; }
+    public void setFirebaseUid(String value) { firebaseUid = value; }
+    public String getAvatarUri(){return avatarUri;}
+    public void setAvatarUri(String value){avatarUri=value;}
+    public String getRecoveryHash(){return recoveryHash;}
+    public void setRecoveryHash(String value){recoveryHash=value;}
 
     public NguoiDung(String hoTen, String email, String matKhau, String soDienThoai) {
         this.hoTen = hoTen;
@@ -69,4 +81,3 @@ public class NguoiDung {
         this.soDienThoai = soDienThoai;
     }
 }
-

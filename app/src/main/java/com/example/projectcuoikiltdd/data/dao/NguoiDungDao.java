@@ -22,11 +22,23 @@ public interface NguoiDungDao {
     @Delete
     void delete(NguoiDung nguoiDung);
 
-    @Query("SELECT * FROM NguoiDung WHERE email = :email AND matKhau = :matKhau LIMIT 1")
-    NguoiDung login(String email, String matKhau);
 
-    @Query("SELECT * FROM NguoiDung WHERE email = :email LIMIT 1")
+    default NguoiDung login(String email, String matKhau) {
+        NguoiDung user = getByEmail(email);
+        return user != null && user.getIdNguoiDung() > 0 && user.getFirebaseUid() == null
+                && com.example.projectcuoikiltdd.utils.Passwords.verify(matKhau, user.getMatKhau()) ? user : null;
+    }
+    @Query("SELECT * FROM NguoiDung WHERE idNguoiDung = :id LIMIT 1")
+    NguoiDung findNow(int id);
+
+
+    @Query("SELECT * FROM NguoiDung WHERE email = :email COLLATE NOCASE LIMIT 1")
     NguoiDung getByEmail(String email);
+    @Query("SELECT * FROM NguoiDung WHERE firebaseUid = :uid LIMIT 1")
+    NguoiDung getByFirebaseUid(String uid);
+
+    @Query("UPDATE NguoiDung SET hoTen = :name, soDienThoai = :phone WHERE idNguoiDung = :owner")
+    int updateProfile(int owner, String name, String phone);
 
     @Query("SELECT * FROM NguoiDung WHERE idNguoiDung = :id LIMIT 1")
     LiveData<NguoiDung> getById(int id);
@@ -34,4 +46,3 @@ public interface NguoiDungDao {
     @Query("SELECT * FROM NguoiDung ORDER BY idNguoiDung DESC")
     LiveData<List<NguoiDung>> getAll();
 }
-

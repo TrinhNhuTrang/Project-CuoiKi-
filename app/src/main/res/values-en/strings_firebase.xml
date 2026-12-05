@@ -1,0 +1,22 @@
+<resources>
+    <string name="firebase_reset">Send Firebase password reset email</string>
+    <string name="firebase_reset_sent">If the Firebase account exists, password reset instructions were sent by email.</string>
+    <string name="firebase_profile_saved">Profile saved to Firestore.</string>
+    <string name="firebase_privacy">When you use a Firebase account, Firebase Authentication handles your email and password. Cloud Firestore stores the name and phone number you enter.</string>
+    <string name="firebase_default_name">Việt Hành user</string>
+    <string name="firebase_unavailable">This build is missing its Firebase configuration.</string>
+    <string name="firebase_login_required">Sign in again to use this account.</string>
+    <string name="firebase_existing_local_account">This email already has an account on this device. Sign in with that account or sign up with another email.</string>
+    <string name="firebase_invalid_name">Enter a name between 2 and 100 characters.</string>
+    <string name="firebase_invalid_phone">Enter a valid phone number.</string>
+    <string name="firebase_weak_password">The password does not meet the Firebase requirements.</string>
+    <string name="firebase_credentials_invalid">The Firebase email or password is incorrect.</string>
+    <string name="firebase_email_registered">This email is registered with Firebase. Sign in or reset your password.</string>
+    <string name="firebase_profile_setup_failed">Your Firebase account was created, but the profile could not be saved. %1$s After resolving the issue, sign in with the email and password you just registered.</string>
+    <string name="firebase_network_error">Could not connect to Firebase. Check your connection and try again.</string>
+    <string name="firebase_too_many_requests">Too many requests. Wait a moment and try again.</string>
+    <string name="firebase_request_error">Firebase could not complete the request. Try again.</string>
+    <string name="firebase_rules_error">Firestore denied access to the profile. Check the security rules.</string>
+    <string name="firebase_database_missing">The default Firestore database was not found. Check Firestore Database in the Firebase Console.</string>
+    <string name="firebase_provider_disabled">Enable Email/Password under Authentication in Firebase Console, then try again.</string>
+</resources>

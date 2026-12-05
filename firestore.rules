@@ -1,0 +1,28 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function ownsProfile(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    function validProfile() {
+      let profile = request.resource.data;
+      return profile.fullName is string
+        && profile.fullName.size() >= 2
+        && profile.fullName.size() <= 100
+        && profile.phone is string
+        && (profile.phone == '' || profile.phone.matches('[+0-9 ()-]{8,20}'));
+    }
+
+    match /users/{uid} {
+      allow get: if ownsProfile(uid);
+      allow create: if ownsProfile(uid)
+        && request.resource.data.keys().hasOnly(['fullName', 'phone'])
+        && validProfile();
+      allow update: if ownsProfile(uid)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['fullName', 'phone'])
+        && validProfile();
+    }
+  }
+}

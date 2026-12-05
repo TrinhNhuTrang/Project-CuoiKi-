@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="plan_title">Lịch trình chuyến đi</string>
+    <string name="plan_create">Tạo lịch trình</string>
+    <string name="plan_relative_day">Ngày %1$d</string>
+    <string name="plan_invalid">Lịch trình chưa hợp lệ. Hãy thử tạo lại.</string>
+    <string name="plan_requested_name">Lịch trình %1$d ngày</string>
+    <string name="plan_ai_description">AI gợi ý điểm dừng theo ngày và buổi. Lịch trình được lưu sau khi tạo xong.</string>
+    <string name="plan_open">Xem lịch trình →</string>
+    <string name="plan_saved">Đã lưu trên thiết bị này</string>
+    <string name="plan_loading">Đang xử lý chuyến đi…</string>
+    <string name="plan_name">Tên chuyến đi</string>
+    <string name="plan_budget">Ngân sách dự kiến (VNĐ)</string>
+    <string name="plan_note">Ghi chú chuyến đi</string>
+    <string name="plan_update_trip">Lưu thay đổi</string>
+    <string name="plan_edit_saved">Chỉnh sửa lịch trình</string>
+    <string name="plan_list">Về Lịch trình</string>
+    <string name="plan_day">Ngày %1$d · %2$s</string>
+    <string name="plan_add">Thêm địa điểm</string>
+    <string name="plan_edit">Chỉnh sửa</string>
+    <string name="plan_remove">Xóa điểm dừng</string>
+    <string name="plan_cancel">Hủy</string>
+    <string name="plan_apply">Áp dụng</string>
+    <string name="plan_period">Buổi tham quan</string>
+    <string name="plan_stop_note">Ghi chú điểm dừng</string>
+    <string name="plan_visit_destination">Tham quan %1$s.</string>
+    <string name="plan_empty_day">Bạn có thể bổ sung hoạt động cho ngày này.</string>
+    <string name="plan_legacy">Chuyến đi này chưa có chi tiết các điểm dừng.</string>
+    <string name="plan_facts">Buổi tham quan là gợi ý sắp xếp. Giờ mở cửa, chi phí và thời gian di chuyển cần được kiểm tra thêm.</string>
+    <string name="plan_no_unused">Các địa điểm gợi ý đã được dùng trong ngày này. Bạn có thể thêm vào ngày khác.</string>
+    <string name="plan_move_day">Ngày tham quan</string>
+    <string name="plan_too_many">Mỗi ngày tối đa 3 điểm dừng, mỗi buổi dùng một lần.</string>
+    <string name="plan_choose_dates">Vui lòng nhập điểm đến và chọn đủ ngày bắt đầu, kết thúc.</string>
+    <string name="plan_duplicate_place_day">Địa điểm này đã có trong ngày được chọn.</string>
+    <string name="plan_empty_trips">Chưa có chuyến đi. Tạo chuyến đi để bắt đầu.</string>
+    <string name="plan_no_trips_on_day">Chưa có chuyến đi trong ngày đã chọn.</string>
+    <string name="plan_all_trips">Tất cả (%1$d)</string>
+    <string name="plan_selected_day">Ngày đang chọn</string>
+    <string name="plan_pick_day">Hãy chọn ngày trên lịch trước.</string>
+    <string name="plan_trip_dates">%1$s → %2$s</string>
+    <string name="plan_budget_value">Ngân sách dự kiến %1$s VNĐ</string>
+    <string-array name="plan_periods"><item>Sáng</item><item>Chiều</item><item>Tối</item></string-array>
+</resources>

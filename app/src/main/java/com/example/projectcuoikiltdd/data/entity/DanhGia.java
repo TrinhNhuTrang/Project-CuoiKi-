@@ -24,7 +24,14 @@ import androidx.room.PrimaryKey;
     },
     indices = {@Index("idNguoiDung"), @Index("idDiadiem")}
 )
+
 public class DanhGia {
+    private Double scenery,service,cleanliness,value;
+    public Double getScenery(){return scenery;} public void setScenery(Double v){scenery=v;}
+    public Double getService(){return service;} public void setService(Double v){service=v;}
+    public Double getCleanliness(){return cleanliness;} public void setCleanliness(Double v){cleanliness=v;}
+    public Double getValue(){return value;} public void setValue(Double v){value=v;}
+
     @PrimaryKey(autoGenerate = true)
     private int idDanhGia;
 
@@ -111,4 +118,3 @@ public class DanhGia {
         this.ngayDanhGia = ngayDanhGia;
     }
 }
-

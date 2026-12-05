@@ -1,0 +1,8 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/travel_background" />
+    <item
+        android:width="210dp"
+        android:height="210dp"
+        android:drawable="@drawable/travel_artwork_bitmap"
+        android:gravity="center" />
+</layer-list>

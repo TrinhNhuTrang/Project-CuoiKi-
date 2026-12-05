@@ -27,7 +27,7 @@
             android:layout_centerVertical="true"
             android:layout_marginStart="12dp"
             android:layout_toEndOf="@id/btn_back"
-            android:text="Tạo Chuyến Đi Mới"
+            android:text="@string/ui_0dc28cd012aa"
             android:textColor="#191C19"
             android:textSize="20sp"
             android:textStyle="bold" />
@@ -87,7 +87,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="match_parent"
                         android:scaleType="centerCrop"
-                        android:src="@drawable/bg_dalat" />
+                        android:src="@drawable/img_da_lat" />
                 </androidx.cardview.widget.CardView>
 
                 <LinearLayout
@@ -103,7 +103,7 @@
                         android:includeFontPadding="false"
                         android:paddingHorizontal="10dp"
                         android:paddingVertical="5dp"
-                        android:text="&lt; Khởi đầu hành trình mới"
+                        android:text="@string/ui_2fb890c5c691"
                         android:textColor="#275D23"
                         android:textSize="11sp"
                         android:textStyle="bold" />
@@ -112,7 +112,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="8dp"
-                        android:text="Lên kế hoạch kỳ nghỉ"
+                        android:text="@string/ui_91d3dffadff5"
                         android:textColor="#191C19"
                         android:textSize="18sp"
                         android:textStyle="bold" />
@@ -122,7 +122,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
                         android:lineSpacingExtra="2dp"
-                        android:text="Tạo mốc lưu giữ từng khoảnh khắc tuyệt mỹ trên dải đất Việt."
+                        android:text="@string/ui_7304fa944f46"
                         android:textColor="#424242"
                         android:textSize="12sp" />
                 </LinearLayout>
@@ -158,7 +158,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Tên chuyến đi"
+                            android:text="@string/ui_ea611ea5b822"
                             android:textColor="#191C19"
                             android:textSize="14sp"
                             android:textStyle="bold" />
@@ -180,7 +180,7 @@
                             android:layout_height="match_parent"
                             android:layout_weight="1"
                             android:background="@null"
-                            android:hint="Nhập tên chuyến đi..."
+                            android:hint="@string/ui_54af7fdfa32e"
                             android:inputType="textCapSentences"
                             android:textColor="#191C19"
                             android:textSize="14sp"
@@ -210,7 +210,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Điểm đến / Tỉnh thành khám phá"
+                            android:text="@string/ui_ea9b38ba40cd"
                             android:textColor="#191C19"
                             android:textSize="14sp"
                             android:textStyle="bold" />
@@ -231,7 +231,7 @@
                             android:layout_height="match_parent"
                             android:layout_weight="1"
                             android:background="@null"
-                            android:hint="Chọn hoặc nhập tỉnh thành..."
+                            android:hint="@string/ui_79c0f44180c9"
                             android:inputType="textCapWords"
                             android:textColor="#191C19"
                             android:textSize="14sp"
@@ -341,7 +341,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Thời gian chuyến đi"
+                                android:text="@string/ui_d18118ac4e72"
                                 android:textColor="#191C19"
                                 android:textSize="14sp"
                                 android:textStyle="bold" />
@@ -386,7 +386,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Bắt đầu"
+                                android:text="@string/ui_95c3f9f5965f"
                                 android:textColor="#616161"
                                 android:textSize="11sp" />
 
@@ -430,7 +430,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Kết thúc"
+                                android:text="@string/ui_9c1ae4f57bf2"
                                 android:textColor="#616161"
                                 android:textSize="11sp" />
 
@@ -571,7 +571,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Ghi chú &amp; Dự định khám phá"
+                            android:text="@string/ui_df68bb77d2ce"
                             android:textColor="#191C19"
                             android:textSize="14sp"
                             android:textStyle="bold" />
@@ -585,7 +585,7 @@
                         android:layout_marginBottom="18dp"
                         android:background="@drawable/bg_input_sage"
                         android:gravity="top|start"
-                        android:hint="Nhập ghi chú, vật dụng cần mang theo..."
+                        android:hint="@string/ui_39ea6d05ed48"
                         android:inputType="textMultiLine|textCapSentences"
                         android:minHeight="84dp"
                         android:padding="14dp"
@@ -609,7 +609,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Ngân sách tham khảo"
+                            android:text="@string/ui_3975afacee93"
                             android:textColor="#191C19"
                             android:textSize="14sp"
                             android:textStyle="bold" />
@@ -630,7 +630,7 @@
                             android:layout_height="match_parent"
                             android:layout_weight="1"
                             android:background="@null"
-                            android:hint="Nhập ngân sách dự kiến..."
+                            android:hint="@string/ui_ac8e67171f1a"
                             android:inputType="text"
                             android:textColor="#191C19"
                             android:textSize="14sp"
@@ -675,7 +675,7 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Gợi ý lịch trình bằng Trợ lý AI Việt Hành"
+                                android:text="@string/ui_c76a9198b4d4"
                                 android:textColor="#191C19"
                                 android:textSize="14sp"
                                 android:textStyle="bold" />
@@ -685,7 +685,7 @@
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="4dp"
                                 android:lineSpacingExtra="2dp"
-                                android:text="Tự động gợi ý các cung đường đẹp, quán ngon bản địa và khung giờ săn mây hợp lý."
+                                android:text="@string/plan_ai_description"
                                 android:textColor="#5A6258"
                                 android:textSize="12sp" />
                         </LinearLayout>
@@ -710,11 +710,22 @@
                 android:layout_marginTop="20dp"
                 android:background="@drawable/bg_pill_today"
                 android:fontFamily="sans-serif-medium"
-                android:text="Tạo Chuyến Đi"
+                android:text="@string/plan_create"
                 android:textAllCaps="false"
                 android:textColor="#FFFFFF"
                 android:textSize="16sp"
                 android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/createTripError"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:accessibilityLiveRegion="polite"
+                android:background="@drawable/bg_login_error"
+                android:padding="12dp"
+                android:textColor="#A51D25"
+                android:visibility="gone" />
 
             <LinearLayout
                 android:id="@+id/newTripTip"

@@ -11,6 +11,12 @@ import java.util.List;
 
 @Dao
 public interface DanhGiaDao {
+    @Query("SELECT * FROM DanhGia WHERE idNguoiDung=:owner ORDER BY ngayDanhGia DESC")
+    LiveData<List<DanhGia>> getByOwner(int owner);
+
+    @Query("SELECT * FROM DanhGia WHERE idDanhGia=:id LIMIT 1")
+    DanhGia findNow(int id);
+
     @Insert
     long insert(DanhGia danhGia);
 

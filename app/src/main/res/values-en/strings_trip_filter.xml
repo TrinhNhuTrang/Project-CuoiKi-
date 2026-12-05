@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="trip_filter_menu">Filter trips</string>
+    <string name="trip_filter_pick_date">Choose date…</string>
+    <string name="trip_filter_day_count">Date %1$d/%2$d (%3$d)</string>
+    <string name="trip_calendar_no_selection">No date selected</string>
+</resources>

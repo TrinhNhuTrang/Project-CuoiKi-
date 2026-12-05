@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AuthFieldLabel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:layout_marginBottom">4dp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/text_title</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="AuthInput">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:background">@drawable/bg_auth_input</item>
+        <item name="android:drawablePadding">12dp</item>
+        <item name="android:drawableTint">@color/green_dark</item>
+        <item name="android:importantForAutofill">no</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingVertical">8dp</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:textColor">@color/text_title</item>
+        <item name="android:textColorHint">@color/text_sub</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="AuthPasswordInput" parent="AuthInput">
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">52dp</item>
+    </style>
+
+    <style name="AuthPasswordToggle">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:layout_gravity">end|center_vertical</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:contentDescription">@string/auth_show_password</item>
+        <item name="android:src">@drawable/ic_visibility</item>
+        <item name="tint">@color/green_dark</item>
+    </style>
+
+    <style name="AuthTab" parent="Widget.Material3.Button.TextButton">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingHorizontal">8dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/text_sub</item>
+        <item name="android:textSize">14sp</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="rippleColor">#24236D39</item>
+    </style>
+
+    <style name="AuthTabActive" parent="AuthTab">
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">@color/green_dark</item>
+        <item name="backgroundTint">@color/white</item>
+    </style>
+
+    <style name="AuthPrimaryButton" parent="Widget.Material3.Button">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">12dp</item>
+        <item name="android:minHeight">52dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">16sp</item>
+        <item name="backgroundTint">@color/auth_button_fill</item>
+        <item name="android:textColor">@color/auth_button_text</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+
+    <style name="AuthTextButton" parent="Widget.Material3.Button.TextButton">
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingHorizontal">8dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/green_dark</item>
+        <item name="android:textSize">14sp</item>
+        <item name="rippleColor">#24236D39</item>
+    </style>
+
+    <style name="AuthError">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="android:accessibilityLiveRegion">polite</item>
+        <item name="android:background">@drawable/bg_login_error</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:textColor">#A51D25</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:visibility">gone</item>
+    </style>
+</resources>

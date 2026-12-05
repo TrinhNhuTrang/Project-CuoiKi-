@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auth_recovery_intro">Enter your registered email to request a password reset. If you created a recovery code in your profile, you can use it now.</string>
+    <string name="auth_recovery_email_hint">Email</string>
+    <string name="auth_recovery_code">Recovery code</string>
+    <string name="auth_recovery_new_password">New password</string>
+    <string name="auth_recovery_confirm_password">Confirm new password</string>
+    <string name="auth_recovery_send_server_email">Send a reset email from the server</string>
+    <string name="auth_recovery_email_sent">If the account exists, password reset instructions were sent by email.</string>
+    <string name="auth_recovery_reset_local">Reset with recovery code</string>
+    <string name="auth_recovery_reset_server">Reset with email code</string>
+    <string name="auth_recovery_back_to_login">Back to sign in</string>
+    <string name="auth_recovery_code_or_link">Recovery code or Firebase link</string>
+    <string name="auth_recovery_reset_firebase">Reset with Firebase link</string>
+    <string name="auth_recovery_firebase_sent">If the Firebase account exists, you’ll receive an email. Open its link, or paste the link into the recovery field and choose Reset with Firebase link.</string>
+    <string name="auth_recovery_invalid_link">The reset link is invalid, expired, or has already been used.</string>
+    <string name="auth_recovery_email_mismatch">The reset link does not match the email address you entered.</string>
+    <string name="auth_recovery_code_required">Enter a recovery code or the link from your email.</string>
+    <string name="auth_recovery_local_code_invalid">The email or recovery code is incorrect.</string>
+    <string name="auth_recovery_password_rule">Use at least 8 characters, including a letter and a number.</string>
+    <string name="auth_recovery_password_mismatch">The passwords do not match.</string>
+    <string name="auth_recovery_working">Processing your request…</string>
+    <string name="auth_recovery_request_failed">Could not complete the request. Try again.</string>
+    <string name="auth_recovery_server_unreachable">Could not reach the Việt Hành server. Check the server and try again.</string>
+    <string name="auth_recovery_complete">Your password has been reset. Sign in with your new password.</string>
+</resources>

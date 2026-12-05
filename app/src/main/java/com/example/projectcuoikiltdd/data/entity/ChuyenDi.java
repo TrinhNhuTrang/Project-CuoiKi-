@@ -4,6 +4,7 @@ import androidx.room.ColumnInfo;
 import androidx.room.Entity;
 import androidx.room.ForeignKey;
 import androidx.room.Index;
+import androidx.room.Ignore;
 import androidx.room.PrimaryKey;
 
 @Entity(
@@ -40,6 +41,18 @@ public class ChuyenDi {
 
     @ColumnInfo(name = "ghiChu")
     private String ghiChu;
+    private String maBanNhap;
+    private String lichTrinhJson;
+
+    @Ignore
+    public ChuyenDi(int owner, String name, String destination, long start, long end, double budget) {
+        this(owner, name, destination, start, end, budget, "");
+    }
+
+    public String getMaBanNhap() { return maBanNhap; }
+    public void setMaBanNhap(String value) { maBanNhap = value; }
+    public String getLichTrinhJson() { return lichTrinhJson; }
+    public void setLichTrinhJson(String value) { lichTrinhJson = value; }
 
     public ChuyenDi(int idNguoiDung, String tenChuyenDi, String diaChi, long ngayBatDau, long ngayKetThuc, double chiPhiDuKien, String ghiChu) {
         this.idNguoiDung = idNguoiDung;

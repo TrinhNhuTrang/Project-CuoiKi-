@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chat_open">Chat với trợ lý Việt Hành</string>
+    <string name="chat_title">Trợ Lý AI Du Lịch Việt Hành</string>
+    <string name="chat_back">Quay lại</string>
+    <string name="chat_new">Chat mới</string>
+    <string name="chat_hint">Hỏi Việt Hành AI bất cứ điều gì…</string>
+    <string name="chat_send">Gửi</string>
+    <string name="chat_wait">Đang xử lý…</string>
+    <string name="chat_retry">Thử lại</string>
+    <string name="chat_edit">Sửa tin nhắn</string>
+    <string name="chat_user">Bạn</string>
+    <string name="chat_assistant">Việt Hành AI</string>
+    <string name="chat_price_unknown">Chưa có dữ liệu giá vé</string>
+    <string name="chat_price_free">Miễn phí</string>
+    <string name="chat_price">Giá vé %1$s VNĐ</string>
+    <string name="chat_selected">Đang hỏi về %1$s · Bỏ chọn</string>
+    <string name="chat_status">● Hỗ trợ bởi Gemini</string>
+    <string name="chat_retry_wait">Chờ thử lại</string>
+    <string name="chat_welcome">Chào bạn! Mình là trợ lý Việt Hành AI 🌿. Mình có thể giúp bạn khám phá địa điểm và gợi ý chuyến đi. Hôm nay bạn muốn đến đâu?</string>
+    <string name="chat_avatar_user">B</string>
+    <string name="chat_more">Tùy chọn trò chuyện</string>
+    <string name="chat_close">Đóng trợ lý</string>
+    <string name="chat_clear_place">Bỏ chọn địa điểm</string>
+    <string name="chat_suggest_itinerary">Gợi ý lịch trình 3N2Đ</string>
+    <string name="chat_suggest_dalat">Khám phá Đà Lạt</string>
+    <string name="chat_suggest_beach">Biển Phú Quốc</string>
+    <string name="chat_prompt_itinerary">Gợi ý lịch trình du lịch 3 ngày 2 đêm</string>
+    <string name="chat_prompt_dalat">Ở Đà Lạt có địa điểm nào ngắm cảnh thiên nhiên?</string>
+    <string name="chat_prompt_beach">Gợi ý địa điểm du lịch biển ở Phú Quốc</string>
+    <string name="chat_place_label">GỢI Ý KHÁM PHÁ</string>
+    <string name="chat_place_detail">Xem chi tiết địa điểm →</string>
+</resources>

@@ -1,0 +1,22 @@
+<resources>
+    <string name="firebase_reset">Gửi email đặt lại mật khẩu Firebase</string>
+    <string name="firebase_reset_sent">Nếu tài khoản Firebase tồn tại, hướng dẫn đã được gửi qua email.</string>
+    <string name="firebase_profile_saved">Đã lưu hồ sơ lên Firestore.</string>
+    <string name="firebase_privacy">Khi bạn dùng tài khoản Firebase, Firebase Authentication xử lý email và mật khẩu. Cloud Firestore lưu họ tên và số điện thoại mà bạn nhập.</string>
+    <string name="firebase_default_name">Người dùng Việt Hành</string>
+    <string name="firebase_unavailable">Bản này chưa được kết nối với Firebase.</string>
+    <string name="firebase_login_required">Hãy đăng nhập lại để dùng tài khoản này.</string>
+    <string name="firebase_existing_local_account">Email này đã có trên thiết bị. Hãy đăng nhập bằng tài khoản hiện có hoặc đăng ký bằng email khác.</string>
+    <string name="firebase_invalid_name">Họ tên cần từ 2 đến 100 ký tự.</string>
+    <string name="firebase_invalid_phone">Số điện thoại không hợp lệ.</string>
+    <string name="firebase_weak_password">Mật khẩu chưa đáp ứng yêu cầu của Firebase.</string>
+    <string name="firebase_credentials_invalid">Email hoặc mật khẩu Firebase không đúng.</string>
+    <string name="firebase_email_registered">Email đã đăng ký trên Firebase. Hãy đăng nhập hoặc đặt lại mật khẩu.</string>
+    <string name="firebase_profile_setup_failed">Đã tạo tài khoản Firebase, nhưng chưa lưu được hồ sơ. %1$s Sau khi khắc phục, hãy đăng nhập bằng email và mật khẩu vừa đăng ký.</string>
+    <string name="firebase_network_error">Chưa kết nối được với Firebase. Hãy kiểm tra mạng rồi thử lại.</string>
+    <string name="firebase_too_many_requests">Bạn đã gửi nhiều yêu cầu. Hãy chờ một lúc rồi thử lại.</string>
+    <string name="firebase_request_error">Firebase chưa xử lý được yêu cầu. Hãy thử lại.</string>
+    <string name="firebase_rules_error">Firestore chưa cho phép truy cập hồ sơ. Hãy kiểm tra quy tắc truy cập.</string>
+    <string name="firebase_database_missing">Chưa tìm thấy cơ sở dữ liệu Firestore mặc định. Hãy kiểm tra mục Firestore Database trong Firebase Console.</string>
+    <string name="firebase_provider_disabled">Hãy bật Email/Password trong mục Authentication của Firebase Console rồi thử lại.</string>
+</resources>

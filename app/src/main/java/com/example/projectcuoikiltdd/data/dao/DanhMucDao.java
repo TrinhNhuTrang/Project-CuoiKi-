@@ -28,6 +28,8 @@ public interface DanhMucDao {
 
     @Query("SELECT * FROM DanhMuc WHERE idDanhMuc = :id LIMIT 1")
     DanhMuc getById(int id);
+    @Query("SELECT idDanhMuc FROM DanhMuc WHERE tenDanhMuc = :name ORDER BY idDanhMuc LIMIT 1")
+    Integer findIdByName(String name);
 
     @Query("SELECT COUNT(*) FROM DanhMuc")
     int getCount();

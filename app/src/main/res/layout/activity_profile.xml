@@ -7,7 +7,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:background="#E9F7EA"
     android:orientation="vertical"
-    tools:context=".ProfileActivity">
+    tools:context=".activity.ProfileActivity">
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -21,7 +21,7 @@
         <ImageView
             android:layout_width="28dp"
             android:layout_height="28dp"
-            android:contentDescription="Logo Việt Hành"
+            android:contentDescription="@string/ui_e0251414af5f"
             android:src="@drawable/ic_logo_trees"
             app:tint="#2E7D32" />
 
@@ -51,7 +51,7 @@
         <ImageView
             android:layout_width="24dp"
             android:layout_height="24dp"
-            android:contentDescription="Thông báo"
+            android:contentDescription="@string/ui_5d6af377c23a"
             android:src="@drawable/ic_bell" />
 
         <ImageView
@@ -59,7 +59,7 @@
             android:layout_height="34dp"
             android:layout_marginStart="16dp"
             android:background="@drawable/bg_circle_light"
-            android:contentDescription="Ảnh đại diện"
+            android:contentDescription="@string/ui_5830f0d9baf4"
             android:padding="7dp"
             android:src="@drawable/ic_person"
             app:tint="#2E7D32" />
@@ -96,7 +96,7 @@
                     android:layout_width="58dp"
                     android:layout_height="58dp"
                     android:background="@drawable/bg_circle_light"
-                    android:contentDescription="Ảnh đại diện"
+                    android:contentDescription="@string/ui_5830f0d9baf4"
                     android:padding="15dp"
                     android:src="@drawable/ic_person"
                     app:tint="@color/green_primary" />
@@ -147,7 +147,7 @@
                 android:layout_marginBottom="8dp"
                 android:fontFamily="sans-serif-medium"
                 android:letterSpacing="0.06"
-                android:text="QUẢN LÝ HÀNH TRÌNH"
+                android:text="@string/ui_dbcd5f46d132"
                 android:textColor="#4F5F52"
                 android:textSize="11sp" />
 
@@ -183,7 +183,7 @@
                         android:layout_weight="1"
                         android:ellipsize="end"
                         android:maxLines="1"
-                        android:text="Chuyến đi của tôi"
+                        android:text="@string/ui_3db9ee71af2d"
                         android:textColor="#1B1B1B"
                         android:textSize="14sp" />
 
@@ -239,7 +239,7 @@
                         android:layout_weight="1"
                         android:ellipsize="end"
                         android:maxLines="1"
-                        android:text="Địa điểm yêu thích"
+                        android:text="@string/ui_cacb80455229"
                         android:textColor="#1B1B1B"
                         android:textSize="14sp" />
 
@@ -295,7 +295,7 @@
                         android:layout_weight="1"
                         android:ellipsize="end"
                         android:maxLines="1"
-                        android:text="Đánh giá &amp; Ảnh đã đăng"
+                        android:text="@string/ui_6c8ed02dda12"
                         android:textColor="#1B1B1B"
                         android:textSize="14sp" />
 
@@ -351,7 +351,7 @@
                         android:layout_weight="1"
                         android:ellipsize="end"
                         android:maxLines="1"
-                        android:text="Bản đồ dấu chân du lịch"
+                        android:text="@string/ui_42419e2e0fb6"
                         android:textColor="#1B1B1B"
                         android:textSize="14sp" />
 
@@ -386,7 +386,7 @@
                 android:layout_marginBottom="8dp"
                 android:fontFamily="sans-serif-medium"
                 android:letterSpacing="0.06"
-                android:text="TÀI KHOẢN &amp; ỨNG DỤNG"
+                android:text="@string/ui_e9565a8edcd2"
                 android:textColor="#4F5F52"
                 android:textSize="11sp" />
 
@@ -422,7 +422,7 @@
                         android:layout_weight="1"
                         android:ellipsize="end"
                         android:maxLines="1"
-                        android:text="Cài đặt ứng dụng &amp; Thông báo"
+                        android:text="@string/ui_e1043c1adbe5"
                         android:textColor="#1B1B1B"
                         android:textSize="14sp" />
 
@@ -464,7 +464,7 @@
                         android:layout_weight="1"
                         android:ellipsize="end"
                         android:maxLines="1"
-                        android:text="Ngôn ngữ &amp; Tiền tệ"
+                        android:text="@string/ui_f3bb25b55864"
                         android:textColor="#1B1B1B"
                         android:textSize="14sp" />
 
@@ -472,7 +472,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginEnd="6dp"
-                        android:text="Tiếng Việt (VND)"
+                        android:text="@string/ui_9ebfb670529e"
                         android:textColor="#6B7A6D"
                         android:textSize="11sp" />
 
@@ -514,7 +514,7 @@
                         android:layout_weight="1"
                         android:ellipsize="end"
                         android:maxLines="1"
-                        android:text="Trung tâm trợ giúp &amp; An toàn"
+                        android:text="@string/ui_ebca1c47fd57"
                         android:textColor="#1B1B1B"
                         android:textSize="14sp" />
 
@@ -556,7 +556,7 @@
                         android:layout_weight="1"
                         android:ellipsize="end"
                         android:maxLines="1"
-                        android:text="Điều khoản &amp; Chính sách bảo mật"
+                        android:text="@string/ui_7bc161a1a57a"
                         android:textColor="#1B1B1B"
                         android:textSize="14sp" />
 
@@ -589,7 +589,8 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="8dp"
-                    android:text="Đăng xuất tài khoản"
+                    android:id="@+id/profileAuthLabel"
+                    android:text="@string/ui_1d5caf099ff0"
                     android:textColor="#D32F2F"
                     android:textSize="14sp"
                     android:textStyle="bold" />
@@ -619,7 +620,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginStart="4dp"
-                        android:text="Việt Hành App"
+                        android:text="@string/ui_1167191ad419"
                         android:textColor="#2E7D32"
                         android:textSize="11sp"
                         android:textStyle="bold" />
@@ -629,7 +630,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
-                    android:text=" Tự hào du lịch Việt "
+                    android:text="@string/ui_84cc1d95fe5d"
                     android:textColor="#6B7A6D"
                     android:textSize="10sp" />
             </LinearLayout>
@@ -660,7 +661,7 @@
             <ImageView
                 android:layout_width="24dp"
                 android:layout_height="24dp"
-                android:contentDescription="Trang chủ"
+                android:contentDescription="@string/ui_738a4cd14852"
                 android:src="@drawable/ic_home"
                 app:tint="#6B7A6D" />
 
@@ -668,7 +669,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
-                android:text="Trang chủ"
+                android:text="@string/ui_738a4cd14852"
                 android:textColor="#6B7A6D"
                 android:textSize="10sp" />
         </LinearLayout>
@@ -712,7 +713,7 @@
             <ImageView
                 android:layout_width="24dp"
                 android:layout_height="24dp"
-                android:contentDescription="Lịch trình"
+                android:contentDescription="@string/ui_02e08aabcc59"
                 android:src="@drawable/ic_compass"
                 app:tint="#6B7A6D" />
 
@@ -720,7 +721,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
-                android:text="Lịch trình"
+                android:text="@string/ui_02e08aabcc59"
                 android:textColor="#6B7A6D"
                 android:textSize="10sp" />
         </LinearLayout>
@@ -738,7 +739,7 @@
             <ImageView
                 android:layout_width="24dp"
                 android:layout_height="24dp"
-                android:contentDescription="Yêu thích"
+                android:contentDescription="@string/ui_433df64124ea"
                 android:src="@drawable/ic_favorite"
                 app:tint="#6B7A6D" />
 
@@ -746,7 +747,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
-                android:text="Yêu thích"
+                android:text="@string/ui_433df64124ea"
                 android:textColor="#6B7A6D"
                 android:textSize="10sp" />
         </LinearLayout>
@@ -764,7 +765,7 @@
             <ImageView
                 android:layout_width="24dp"
                 android:layout_height="24dp"
-                android:contentDescription="Cá nhân"
+                android:contentDescription="@string/ui_b8a7951b6521"
                 android:src="@drawable/ic_person"
                 app:tint="#2E7D32" />
 
@@ -772,7 +773,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="2dp"
-                android:text="Cá nhân"
+                android:text="@string/ui_b8a7951b6521"
                 android:textColor="#2E7D32"
                 android:textSize="10sp" android:textStyle="bold" />
         </LinearLayout>

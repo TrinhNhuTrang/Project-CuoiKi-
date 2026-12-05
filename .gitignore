@@ -14,3 +14,11 @@
 .cxx
 local.properties
 /secrets.properties
+/app/google-services.json
+
+# Backend persistent runtime data
+/data/
+/app/backend/data/
+/backend/data/
+/backend/build/
+/backend/.gradle/

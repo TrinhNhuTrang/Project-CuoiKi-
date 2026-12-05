@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.ProjectCuoiKiLTDD.Launch" parent="Theme.ProjectCuoiKiLTDD">
+        <item name="android:windowBackground">@color/travel_background</item>
+        <item name="android:windowSplashScreenBackground">@color/travel_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+    </style>
+</resources>

@@ -54,6 +54,9 @@
     <string name="reviews_title">Đánh giá từ du khách</string>
     <string name="map_section_title">Vị trí trên bản đồ</string>
     <string name="map_open_action">Xem bản đồ</string>
+    <string name="map_location_unavailable">Địa điểm này chưa có tọa độ.</string>
+    <string name="place_mark_visited">Đánh dấu đã đến</string>
+    <string name="place_marked_visited">Đã đến ✓ (bấm để bỏ)</string>
     <string name="results_share">Chia sẻ</string>
     <string name="place_tab_label">Địa điểm</string>
     <string name="review_reply">Trả lời</string>

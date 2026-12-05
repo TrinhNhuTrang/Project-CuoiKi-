@@ -31,12 +31,18 @@ public class ChuyenDiAdapter extends RecyclerView.Adapter<ChuyenDiAdapter.TripVi
     private List<ChuyenDi> tripList = new ArrayList<>();
     private final OnTripClickListener clickListener;
     private final OnTripDeleteListener deleteListener;
+    private final OnTripClickListener editListener;
     private final SimpleDateFormat dateFormat = new SimpleDateFormat("dd/MM/yyyy", Locale.getDefault());
     private final DecimalFormat currencyFormat = new DecimalFormat("#,###");
 
     public ChuyenDiAdapter(OnTripClickListener clickListener, OnTripDeleteListener deleteListener) {
+        this(clickListener, clickListener, deleteListener);
+    }
+    public ChuyenDiAdapter(OnTripClickListener clickListener, OnTripClickListener editListener, OnTripDeleteListener deleteListener) {
         this.clickListener = clickListener;
+        this.editListener = editListener;
         this.deleteListener = deleteListener;
+        dateFormat.setTimeZone(java.util.TimeZone.getTimeZone("Asia/Ho_Chi_Minh"));
     }
 
     public void setTripList(List<ChuyenDi> tripList) {
@@ -113,8 +119,8 @@ public class ChuyenDiAdapter extends RecyclerView.Adapter<ChuyenDiAdapter.TripVi
             });
 
             btnEditTrip.setOnClickListener(v -> {
-                if (clickListener != null) {
-                    clickListener.onTripClick(trip);
+                if (editListener != null) {
+                    editListener.onTripClick(trip);
                 }
             });
 

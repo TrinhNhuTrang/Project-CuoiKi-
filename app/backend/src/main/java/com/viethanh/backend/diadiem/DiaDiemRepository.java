@@ -2,6 +2,7 @@ package com.viethanh.backend.diadiem;
 
 import java.sql.ResultSet;
 import java.sql.SQLException;
+import java.text.Normalizer;
 import java.util.List;
 import java.util.Locale;
 import java.util.Optional;
@@ -27,21 +28,24 @@ public class DiaDiemRepository {
     }
 
     public List<DiaDiem> tim(int tinhId, int loaiId, String tuKhoa) {
-        String mauTimKiem = "%" + tuKhoa.strip().toLowerCase(Locale.ROOT)
-                .replace("!", "!!").replace("%", "!%").replace("_", "!_") + "%";
-
-        return jdbc.sql(SELECT_DIA_DIEM + """
+        List<DiaDiem> matches = jdbc.sql(SELECT_DIA_DIEM + """
                         WHERE (:tinhId = 0 OR d.tinh_id = :tinhId)
                           AND (:loaiId = 0 OR d.loai_id = :loaiId)
-                          AND (LOWER(d.ten) LIKE :tuKhoa ESCAPE '!'
-                               OR LOWER(d.dia_chi) LIKE :tuKhoa ESCAPE '!')
                         ORDER BY d.id
                         """)
                 .param("tinhId", tinhId)
                 .param("loaiId", loaiId)
-                .param("tuKhoa", mauTimKiem)
                 .query(DiaDiemRepository::docDiaDiem)
                 .list();
+        String keyword = searchText(tuKhoa);
+        if (keyword.isEmpty()) return matches;
+        return matches.stream().filter(place -> searchText(place.tenDiaDiem()).contains(keyword)
+                || searchText(place.diaChi()).contains(keyword)).toList();
+    }
+
+    private static String searchText(String value) {
+        return Normalizer.normalize(value.strip().toLowerCase(Locale.ROOT), Normalizer.Form.NFD)
+                .replaceAll("\\p{M}+", "").replace('đ', 'd');
     }
 
     public Optional<DiaDiem> timTheoId(int id) {

@@ -1,72 +1,47 @@
 package com.example.projectcuoikiltdd.utils;
-
 import android.content.Context;
 import android.content.SharedPreferences;
-
-import com.example.projectcuoikiltdd.data.database.AppDatabase;
 import com.example.projectcuoikiltdd.data.entity.NguoiDung;
-
+import com.example.projectcuoikiltdd.data.firebase.FirebaseGateway;
 public class UserSession {
-    private static final String PREF_NAME = "user_session";
-    private static final String KEY_USER_ID = "user_id";
-    private static final String KEY_USER_NAME = "user_name";
-    private static final String KEY_USER_EMAIL = "user_email";
-    private static final int DEFAULT_USER_ID = 1;
-
     private static UserSession instance;
     private final SharedPreferences prefs;
-
+    private final FirebaseGateway firebase;
+    private int userId;
+    private String name, email;
     private UserSession(Context context) {
-        prefs = context.getApplicationContext().getSharedPreferences(PREF_NAME, Context.MODE_PRIVATE);
+        prefs = context.getApplicationContext().getSharedPreferences("user_session", Context.MODE_PRIVATE);
+        firebase = new FirebaseGateway(context);
+        userId = prefs.getInt("user_id", 0); name = prefs.getString("user_name", "Khách"); email = prefs.getString("user_email", "");
+        if (!prefs.getBoolean("firebase_session", false)) firebase.signOut();
+    }
+    public static synchronized UserSession getInstance(Context context) { if (instance == null) instance = new UserSession(context); return instance; }
+    public synchronized int getCurrentUserId(Context context) { return userId; }
+    public synchronized String getUserName() { return name; }
+    public synchronized String getUserEmail() { return email; }
+    public synchronized boolean isLoggedIn() { return userId > 0; }
+    public void saveUser(Context context, NguoiDung user) { saveUser(context, user, true); }
+    public synchronized void saveUser(Context context, NguoiDung user, boolean remember) {
+        if (user == null || user.getIdNguoiDung() <= 0) return;
+        boolean firebaseSession = user.getFirebaseUid() != null;
+        if (!firebaseSession) firebase.signOut();
+        userId = user.getIdNguoiDung(); name = user.getHoTen(); email = user.getEmail();
+        SharedPreferences.Editor edit = prefs.edit().clear();
+        if (remember) edit.putInt("user_id", userId).putString("user_name", name).putString("user_email", email)
+                .putBoolean("firebase_session", firebaseSession);
+        edit.apply();
     }
 
-    public static synchronized UserSession getInstance(Context context) {
-        if (instance == null) {
-            instance = new UserSession(context);
-        }
-        return instance;
+    public synchronized void refreshUser(NguoiDung user) {
+        if(user==null||user.getIdNguoiDung()!=userId)return;
+        name=user.getHoTen();email=user.getEmail();
+        if(prefs.contains("user_id"))prefs.edit().putString("user_name",name).putString("user_email",email).apply();
     }
-
-    public int getCurrentUserId(Context context) {
-        int userId = prefs.getInt(KEY_USER_ID, DEFAULT_USER_ID);
-        ensureUserExistsInDb(context, userId);
-        return userId;
-    }
-
-    public void saveUser(Context context, NguoiDung user) {
-        if (user != null) {
-            prefs.edit()
-                    .putInt(KEY_USER_ID, user.getIdNguoiDung())
-                    .putString(KEY_USER_NAME, user.getHoTen())
-                    .putString(KEY_USER_EMAIL, user.getEmail())
-                    .apply();
-        }
-    }
-
-    public String getUserName() {
-        return prefs.getString(KEY_USER_NAME, "Người dùng Việt Hành");
-    }
-
-    public String getUserEmail() {
-        return prefs.getString(KEY_USER_EMAIL, "user@viethanh.com");
-    }
-
-    public boolean isLoggedIn() {
-        return prefs.contains(KEY_USER_ID);
-    }
-
-    public void logout() {
+    public synchronized void logout() {
+        firebase.signOut();
+        userId = 0;
+        name = "Khách";
+        email = "";
         prefs.edit().clear().apply();
-    }
-
-    private void ensureUserExistsInDb(Context context, int userId) {
-        AppDatabase.databaseWriteExecutor.execute(() -> {
-            AppDatabase db = AppDatabase.getDatabase(context);
-            if (db.nguoiDungDao().getByEmail("user@viethanh.com") == null) {
-                NguoiDung defaultUser = new NguoiDung("Tín - Việt Hành User", "user@viethanh.com", "123456", "0901234567");
-                defaultUser.setIdNguoiDung(DEFAULT_USER_ID);
-                db.nguoiDungDao().insert(defaultUser);
-            }
-        });
     }
 }

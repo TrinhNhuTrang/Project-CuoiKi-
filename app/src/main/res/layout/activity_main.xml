@@ -55,6 +55,8 @@
             android:layout_height="20dp"
             android:importantForAccessibility="no"
             android:scaleType="fitCenter"
+            android:id="@+id/homeNotificationButton"
+            android:contentDescription="@string/ui_notifications"
             android:src="@drawable/ic_bell" />
 
         <com.google.android.material.imageview.ShapeableImageView
@@ -71,11 +73,11 @@
             app:shapeAppearanceOverlay="@style/CircleImage" />
     </LinearLayout>
 
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
     <ScrollView
         android:id="@+id/scrollHome"
         android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
+        android:layout_height="match_parent"
         android:fillViewport="true"
         android:scrollbars="none">
 
@@ -187,7 +189,7 @@
                         android:layout_height="match_parent"
                         android:importantForAccessibility="no"
                         android:scaleType="centerCrop"
-                        android:src="@drawable/img_photo1" />
+                        android:src="@drawable/img_ha_long" />
 
                     <View
                         android:layout_width="match_parent"
@@ -619,6 +621,12 @@
             </FrameLayout>
         </LinearLayout>
     </ScrollView>
+        <com.google.android.material.floatingactionbutton.FloatingActionButton
+            android:id="@+id/homeChatButton" android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="bottom|end" android:layout_margin="20dp"
+            android:contentDescription="@string/ui_596fff9a8a61" android:src="@drawable/ic_chat_robot"
+            app:backgroundTint="@color/green_primary" app:tint="@color/white" />
+    </FrameLayout>
 
     <com.google.android.material.bottomnavigation.BottomNavigationView
         android:id="@+id/bottom_navigation"

@@ -21,8 +21,7 @@ public class YeuThichRepository {
 
     public void themYeuThich(int idNguoiDung, int idDiadiem) {
         AppDatabase.databaseWriteExecutor.execute(() -> {
-            YeuThich yt = new YeuThich(idNguoiDung, idDiadiem, System.currentTimeMillis());
-            yeuThichDao.insert(yt);
+            yeuThichDao.addOnce(idNguoiDung, idDiadiem);
         });
     }
 

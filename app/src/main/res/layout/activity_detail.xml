@@ -50,6 +50,7 @@
             android:layout_width="24dp"
             android:layout_height="24dp"
             android:padding="2dp"
+            android:contentDescription="@string/ui_19b6f01277bd"
             android:src="@drawable/ic_share" />
 
         <com.google.android.material.imageview.ShapeableImageView
@@ -59,10 +60,11 @@
             android:scaleType="centerCrop"
             android:src="@drawable/ic_account_circle"
             app:shapeAppearanceOverlay="@style/CircleImage"
-            tools:src="@drawable/img_avatar" />
+            tools:src="@drawable/ic_account_circle" />
     </LinearLayout>
 
     <ScrollView
+        android:id="@+id/placeDetailScroll"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
@@ -109,7 +111,8 @@
                         android:layout_height="38dp"
                         android:background="@drawable/bg_circle_white"
                         android:padding="9dp"
-                        android:src="@drawable/ic_share" />
+                        android:contentDescription="@string/ui_19b6f01277bd"
+            android:src="@drawable/ic_share" />
 
                     <ImageView
                         android:id="@+id/btnHeart"
@@ -164,6 +167,17 @@
                     android:textSize="12sp"
                     tools:text="📍 Xã Trường Yên, huyện Hoa Lư, tỉnh Ninh Bình"
                     android:id="@+id/placeAddress" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnMarkVisited"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/place_mark_visited"
+                    android:textColor="@color/green_primary"
+                    android:visibility="gone"
+                    app:strokeColor="@color/green_primary" />
 
                 <!-- 3 THÔNG SỐ -->
                 <LinearLayout
@@ -243,7 +257,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Thời gian lý tưởng"
+                            android:text="@string/ui_f2daa713df12"
                             android:textColor="@color/text_gray"
                             android:textSize="10sp" />
                     </LinearLayout>
@@ -267,7 +281,7 @@
                             android:background="@drawable/bg_chip_on"
                             android:paddingHorizontal="14dp"
                             android:paddingVertical="7dp"
-                            android:text="Tổng quan"
+                            android:text="@string/ui_286a38e3d5b6"
                             android:textColor="@color/white"
                             android:textSize="12sp" />
 
@@ -278,7 +292,7 @@
                             android:background="@drawable/bg_chip_off"
                             android:paddingHorizontal="14dp"
                             android:paddingVertical="7dp"
-                            android:text="Giá vé &amp; Dịch vụ"
+                            android:text="@string/ui_b95c75d8fd4f"
                             android:textColor="@color/green_dark"
                             android:textSize="12sp" />
 
@@ -290,7 +304,7 @@
                             android:background="@drawable/bg_chip_off"
                             android:paddingHorizontal="14dp"
                             android:paddingVertical="7dp"
-                            android:text="Đánh giá"
+                            android:text="@string/ui_d0170783fe38"
                             android:textColor="@color/green_dark"
                             android:textSize="12sp" />
 
@@ -301,7 +315,7 @@
                             android:background="@drawable/bg_chip_off"
                             android:paddingHorizontal="14dp"
                             android:paddingVertical="7dp"
-                            android:text="Hình ảnh"
+                            android:text="@string/ui_dd4aa7bb8611"
                             android:textColor="@color/green_dark"
                             android:textSize="12sp" />
                     </LinearLayout>
@@ -311,7 +325,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="14dp"
-                    android:text="Giới thiệu điểm đến"
+                    android:text="@string/ui_b84cf1961110"
                     android:textColor="@color/text_dark"
                     android:textSize="15sp"
                     android:textStyle="bold" />
@@ -346,7 +360,7 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="Góc check-in nổi bật"
+                        android:text="@string/ui_a9ea8c679c05"
                         android:textColor="@color/text_dark"
                         android:textSize="15sp"
                         android:textStyle="bold" />
@@ -408,27 +422,27 @@
                     android:layout_marginTop="4dp"
                     android:text="@string/map_open_action"
                     android:textColor="@color/green_primary"
+                    android:visibility="gone"
                     app:strokeColor="@color/green_primary" />
 
-                <androidx.fragment.app.FragmentContainerView
-                    android:id="@+id/placeMapPreview"
+                <TextView
+                    android:id="@+id/placeMapUnavailable"
                     android:layout_width="match_parent"
-                    android:layout_height="240dp"
+                    android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
-                    android:background="@drawable/bg_note_card"
-                    android:clipToOutline="true"
-                    android:padding="1dp"
+                    android:text="@string/map_location_unavailable"
+                    android:textColor="@color/text_dark"
+                    android:textSize="14sp"
                     android:visibility="gone" />
             </LinearLayout>
         </LinearLayout>
     </ScrollView>
 
     <!-- THANH NÚT DƯỚI -->
-    <LinearLayout
+    <FrameLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@color/white"
-        android:orientation="horizontal"
         android:padding="12dp">
 
         <TextView
@@ -437,8 +451,8 @@
             android:layout_height="48dp"
             android:background="@drawable/bg_button"
             android:gravity="center"
-            android:text="✔ Thêm vào lịch trình"
+            android:text="@string/ui_ccf9f9b52bb4"
             android:textColor="@color/white"
             android:textStyle="bold" />
-    </LinearLayout>
+    </FrameLayout>
 </LinearLayout>

@@ -11,6 +11,17 @@ import java.util.List;
 
 @Dao
 public interface DiaDiemDao {
+    @Query("SELECT * FROM DiaDiem ORDER BY idDiadiem LIMIT 201")
+    List<DiaDiem> getAllNow();
+
+    @Query("SELECT * FROM DiaDiem WHERE idDiadiem = :id LIMIT 1")
+    DiaDiem findNow(int id);
+
+    @Query("SELECT * FROM DiaDiem WHERE tenDiaDiem = :name COLLATE NOCASE ORDER BY idDiadiem LIMIT 2")
+    List<DiaDiem> findExactName(String name);
+
+    @Query("SELECT idDiadiem FROM DiaDiem WHERE tenDiaDiem = :name AND diaChi = :address ORDER BY idDiadiem LIMIT 1")
+    Integer findIdByNameAndAddress(String name, String address);
     @Insert
     long insert(DiaDiem diaDiem);
 

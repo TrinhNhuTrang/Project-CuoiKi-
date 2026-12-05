@@ -17,6 +17,8 @@ import androidx.room.PrimaryKey;
     indices = {@Index("idDanhMuc")}
 )
 public class DiaDiem {
+    public static final double UNKNOWN_TICKET_PRICE = -1;
+
     @PrimaryKey(autoGenerate = true)
     private int idDiadiem;
 
@@ -121,6 +123,10 @@ public class DiaDiem {
 
     public double getGiaVe() {
         return giaVe;
+    }
+
+    public boolean hasCoordinates() {
+        return Math.abs(viDo) <= 90 && Math.abs(kinhDo) <= 180 && (viDo != 0 || kinhDo != 0);
     }
 
     public void setGiaVe(double giaVe) {
